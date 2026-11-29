@@ -109,8 +109,8 @@ npm run build
 npm start
 📁 Project Structure
 The exact folder layout may vary. The application is organized around
-Next.js routes, React components, and shared styling. A typical
-high-level structure is:
+Next.js routes, React components, and shared styling.
+A typical high-level structure is:
 india-flood-response/
 ├── app/                  # Next.js routes and page layouts
 ├── components/           # Reusable UI components, if separated
@@ -176,4 +176,4 @@ and terms. The india-regions dataset is identified in the project
 documentation as CC BY 4.0; retain the required attribution when using
 it.
 📬 Contact
-- 👤 Developer Name: \(Enter your name\)red\)
+- 👤 Developer Name: \(Ashif Ahmad)
