@@ -42,6 +42,8 @@ The platform demonstrates how citizens, trainees, and response operators can exp
 - [Contact](#contact)
 
 ---
+DEPLOYED LINK 
+Deployed Application: https://current-india-flood-response.vercel.app/login 
 
 ## Overview
 
